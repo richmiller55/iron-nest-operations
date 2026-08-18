@@ -7,6 +7,18 @@ describe the math involved using Scala 3.8.3 quiet mode
 It helps both the gunfire mech beu also the Game theory aned OR aspects of the operation
 Use latex for formula so we all understand the math
 ---
+given
+
+Hostile Profile: 3× Fortified bunkers (Heavy armor, stationary), 2× Supply convoys (Soft-skinned, stationary)
+Counter-Battery Threat: Tcb  = 90  seconds (active radar, impact-triggered)
+Target Coordinates:
+Target A (Bunker 1): Bearing 045°, Range 12 km
+Target B (Bunker 2): Bearing 090°, Range 10 km
+Target C (Bunker 3): Bearing 135°, Range 11 km
+Target D (Convoy 1): Bearing 060°, Range 8 km
+Target E (Convoy 2): Bearing 120°, Range 9 km
+Ammunition Stockpile: 12× AP, 18× HE, 4× Star Shells
+Initial Turret State: Bearing 000°, both guns unloaded, player at calculation desk
 
 ## The Two-Gun Solution: Core Philosophies
 Managing each massive barrel as an independent firing chain allows players to maximize target coverage and exploit built-in mechanical time delays.

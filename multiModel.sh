@@ -5,7 +5,7 @@
 # ==========================================
 PROMPT_FILE="prompts/iron_nest_up_tempo.md"
 OUT_DIR="results/iron-nest/"
-OUT_PREFIX="iron_nest_up_checklists_to_avoid_screwups"
+OUT_PREFIX="iron_nest_doctrine_draft"
 # Exact OpenRouter active network slug identities
 MODELS=(
     "anthropic/claude-4.8-opus-20260528"
